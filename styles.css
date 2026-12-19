@@ -174,6 +174,9 @@ html[lang="zh"] .mnav a{font-family:var(--sc)}
 .plan li::before{content:"✓";font-weight:800;color:var(--red);flex:none}
 .plan.hot li::before{color:var(--peach)}
 .plan .badge{position:absolute;top:-16px;right:20px;background:var(--red);color:#fff;border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px;border:3px solid var(--cream)}
+.plan-ask{margin-top:14px;text-align:center;font:600 14px/1.3 var(--body);color:inherit;opacity:.78;text-decoration:underline;text-underline-offset:3px}
+html[lang="zh"] .plan-ask{font-family:var(--sc)}
+.plans-note a{color:inherit;font-weight:700}
 .plans-note{margin-top:20px;font-size:13px;color:var(--ink-70);text-align:center}
 
 /* partners */
